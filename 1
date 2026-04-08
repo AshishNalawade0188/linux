@@ -1,0 +1,188 @@
+1. Create a directory named `linux_lab`
+==> bda11@ubuntu-OptiPlex-7010:~$ mkdir linux_lab
+
+2. Inside it, create subdirectories:
+
+   * `data`
+   * `backup`
+   * `reports`
+==> bda11@ubuntu-OptiPlex-7010:~/linux_lab$ mkdir data backup reports
+    bda11@ubuntu-OptiPlex-7010:~/linux_lab$ ls -l
+    total 12
+    drwxrwxr-x 2 bda11 bda11 4096 Apr  8 10:26 backup
+    drwxrwxr-x 2 bda11 bda11 4096 Apr  8 10:26 data
+    drwxrwxr-x 2 bda11 bda11 4096 Apr  8 10:26 reports
+
+3. Navigate into `data`
+==> bda11@ubuntu-OptiPlex-7010:~/linux_lab$ cd data
+    bda11@ubuntu-OptiPlex-7010:~/linux_lab/data$ ls -l
+    total 0
+
+
+4. Display current directory path
+==> bda11@ubuntu-OptiPlex-7010:~/linux_lab/data$ pwd
+    /home/bda11/linux_lab/data
+
+5. List all files and folders
+==> bda11@ubuntu-OptiPlex-7010:~/linux_lab/data$ ls -l
+    total 0
+
+
+Part 2: File Creation & Writing
+
+6. Create a file `students.txt` using `cat >` and add at least 5 student records
+==> bda11@ubuntu-OptiPlex-7010:~/linux_lab/data$ cat > students.txt
+    Ashish
+    Suchita
+    Tanuja
+    Sanika
+    Harshada
+    bda11@ubuntu-OptiPlex-7010:~/linux_lab/data$ cat students.txt
+    Ashish
+    Suchita
+    Tanuja
+    Sanika
+    Harshada
+    
+7. Create another file `courses.txt` using `echo` and add 3–4 lines
+==> bda11@ubuntu-OptiPlex-7010:~/linux_lab/data$ echo > cources.txt
+    bda11@ubuntu-OptiPlex-7010:~/linux_lab/data$ cat>cources.txt
+    python
+    java
+    linux
+    bigdata
+    mysql
+    bda11@ubuntu-OptiPlex-7010:~/linux_lab/data$ cat cources.txt
+    python
+    java
+    linux
+    bigdata
+    mysql
+
+8. Display both files
+==> bda11@ubuntu-OptiPlex-7010:~/linux_lab/data$ cat students.txt
+    Ashish
+    Suchita
+    Tanuja
+    Sanika
+    Harshada
+    bda11@ubuntu-OptiPlex-7010:~/linux_lab/data$ cat cources.txt
+    python
+    java
+    bigdata
+    mysql
+    linux
+
+Part 3: Append & Modify
+==> bda11@ubuntu-OptiPlex-7010:~/linux_lab/data$ cat >> student.txt
+    Samiksha
+    SIddhi
+    bda11@ubuntu-OptiPlex-7010:~/linux_lab/data$ cat >> cources.txt
+    c
+    c++
+    R language
+
+
+9. Append 2 more student records to `students.txt`
+==> bda11@ubuntu-OptiPlex-7010:~/linux_lab/data$ cat >> students.txt
+  Vipul
+  Shardul
+  bda11@ubuntu-OptiPlex-7010:~/linux_lab/data$ cat students.txt
+  Ashish
+  Suchita
+  Tanuja
+  Sanika
+  Harshada
+  Vipul
+  Shardul
+
+10. Overwrite `courses.txt` with new content
+==> bda11@ubuntu-OptiPlex-7010:~/linux_lab/data$ cat > cources.txt
+    the cdac module coves the bigdata, dac, dtiss, mobile computing and etc
+    its most importatnt to entry in IT company
+    bda11@ubuntu-OptiPlex-7010:~/linux_lab/data$ cat cources.txt
+    the cdac module coves the bigdata, dac, dtiss, mobile computing and etc
+    its most importatnt to entry in IT company
+    bda11@ubuntu-OptiPlex-7010:~/linux_lab/data$
+
+ Part 4: Search Operations (`grep`)
+ ==> bda11@ubuntu-OptiPlex-7010:~/linux_lab/data$ grep 'IT' cources.txt
+    its most importatnt to entry in IT company
+
+
+11. Search for a specific student name in `students.txt`
+==> bda11@ubuntu-OptiPlex-7010:~/linux_lab/data$ grep 'Harshada' students.txt
+    Harshada
+
+12. Display matching lines with line numbers
+==> bda11@ubuntu-OptiPlex-7010:~/linux_lab/data$ grep -ni "Tanuja" students.txt
+    3:Tanuja
+
+13. Perform case-insensitive search
+==> bda11@ubuntu-OptiPlex-7010:~/linux_lab/data$ grep -i "Ashish" students.txt
+    Ashish
+
+14. Count how many lines match a specific keyword
+==> bda11@ubuntu-OptiPlex-7010:~/linux_lab/data$ grep  "cdac" cources.txt|wc -l
+    1
+
+Part 5: Count Operations (`wc`)
+==> bda11@ubuntu-OptiPlex-7010:~/linux_lab/data$ wc students.txt
+     7  7 53 students.txt
+
+
+15. Count number of lines in `students.txt`
+==> bda11@ubuntu-OptiPlex-7010:~/linux_lab/data$ wc -l students.txt
+    7 students.txt
+
+16. Count number of words in `courses.txt`
+==> bda11@ubuntu-OptiPlex-7010:~/linux_lab/data$ wc -w cources.txt
+    20 cources.txt
+
+17. Count characters in `students.txt`
+==> bda11@ubuntu-OptiPlex-7010:~/linux_lab/data$ wc -c students.txt
+    53 students.txt
+
+
+ Part 6: Combined Commands
+
+18. Count how many times a specific word appears in `students.txt`
+==> bda11@ubuntu-OptiPlex-7010:~/linux_lab/data$ grep 'Ashish' students.txt|wc -w
+    1
+
+19. Count lines containing a keyword using a single command
+==> bda11@ubuntu-OptiPlex-7010:~/linux_lab/data$ grep 'Ashish' students.txt|wc -l
+  1
+
+20. Count words only in matching lines
+==> bda11@ubuntu-OptiPlex-7010:~/linux_lab/data$ grep -oi -w 'Ashish' students.txt|wc -w
+    3
+
+
+
+Part 7: Copy & Move
+
+21. Copy all `.txt` files from `data` to `backup`
+22. Move `courses.txt` to `reports`
+23. Rename `students.txt` to `student_data.txt`
+
+ Part 8: View File Content
+
+24. Display first 3 lines of `student_data.txt`
+25. Display last 3 lines
+26. Display full file content
+
+Part 9: Navigation Practice
+
+27. Move back to parent directory
+28. Navigate to `backup`
+29. List all files in `backup`
+
+Part 10: Wildcards & Listing
+
+30. List only `.txt` files
+31. Display contents of all `.txt` files using one command
+32. Create a file `final_report.txt` that contains:
+
+* Combined content of all `.txt` files
+* Total number of lines at the end of the file
