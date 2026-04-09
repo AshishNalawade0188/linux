@@ -1,0 +1,270 @@
+1) 
+talentum@talentum-virtual-machine:~/labs/linux$ cat>fruits
+apple
+apple
+apple
+banana
+mango
+mango
+pineapple
+grapes
+talentum@talentum-virtual-machine:~/labs/linux$ cat fruits
+apple
+apple
+apple
+banana
+mango
+mango
+pineapple
+grapes
+talentum@talentum-virtual-machine:~/labs/linux$ uniq fruits
+apple
+banana
+mango
+pineapple
+grapes
+talentum@talentum-virtual-machine:~/labs/linux$ uniq -c fruits
+      3 apple
+      1 banana
+      2 mango
+      1 pineapple
+      1 grapes
+
+
+2)
+talentum@talentum-virtual-machine:~/labs/linux$ pwd/home/talentum/labs/linux
+
+
+3)
+talentum@talentum-virtual-machine:~/labs/linux$ ls  -l /
+total 2108940
+drwxr-xr-x   2 root root       4096 Apr  8 09:46 bin
+drwxr-xr-x   3 root root       4096 Feb 10  2023 boot
+drwxrwxr-x   2 root root       4096 Oct 29  2020 cdrom
+-rw-------   1 root root   11956224 Oct 29  2020 core
+drwxr-xr-x  18 root root       4420 Apr  9 08:53 dev
+drwxr-xr-x 130 root root      12288 Apr  7 11:48 etc
+drwxr-xr-x   3 root root       4096 Oct 29  2020 home
+lrwxrwxrwx   1 root root         33 May 24  2022 initrd.img -> boot/initrd.img-5.4.0-113-generic
+lrwxrwxrwx   1 root root         33 May 24  2022 initrd.img.old -> boot/initrd.img-5.4.0-110-generic
+drwxr-xr-x  21 root root       4096 May 12  2022 lib
+drwxr-xr-x   2 root root       4096 May 12  2022 lib64
+drwx------   2 root root      16384 Oct 29  2020 lost+found
+drwxr-xr-x   4 root root       4096 Feb 10  2023 media
+drwxr-xr-x   3 root root       4096 Oct 29  2020 mnt
+drwxr-xr-x   4 root root       4096 Apr  8 14:48 opt
+dr-xr-xr-x 377 root root          0 Apr  9 08:52 proc
+drwx------   6 root root       4096 Oct 29  2021 root
+drwxr-xr-x  29 root root        920 Apr  9 08:58 run
+drwxr-xr-x   2 root root      12288 Apr  9  2026 sbin
+drwxr-xr-x  20 root root       4096 Feb 10  2023 snap
+drwxr-xr-x   2 root root       4096 Feb 10  2019 srv
+-rw-------   1 root root 2147483648 Oct 29  2020 swapfile
+dr-xr-xr-x  13 root root          0 Apr  9  2026 sys
+drwxrwxrwt  15 root root      12288 Apr  9 09:51 tmp
+drwxr-xr-x  11 root root       4096 Oct 29  2020 usr
+drwxr-xr-x  14 root root       4096 Feb 10  2019 var
+lrwxrwxrwx   1 root root         30 May 24  2022 vmlinuz -> boot/vmlinuz-5.4.0-113-generic
+lrwxrwxrwx   1 root root         30 May 24  2022 vmlinuz.old -> boot/vmlinuz-5.4.0-110-generic
+talentum@talentum-virtual-machine:~/labs/linux$ 
+
+4) 
+talentum@talentum-virtual-machine:~/labs$ mkdir c java
+talentum@talentum-virtual-machine:~/labs$ cd c
+talentum@talentum-virtual-machine:~/labs/c$ touch f1.c f2.c f3.c
+talentum@talentum-virtual-machine:~/labs/c$ cd ..
+talentum@talentum-virtual-machine:~/labs$ cd java
+talentum@talentum-virtual-machine:~/labs/java$ touch first.java second.java
+talentum@talentum-virtual-machine:~/labs/java$ ls
+first.java  second.java
+talentum@talentum-virtual-machine:~/labs/java$ cd ..
+talentum@talentum-virtual-machine:~/labs$ ls
+c   java 
+
+5) talentum@talentum-virtual-machine:~/labs$ cp c/* .
+talentum@talentum-virtual-machine:~/labs$ ls 
+3  die   f2.c    hd-fruits   linus      sw-fruits1
+a  dir1  f3.c    hd-fruits1  linux      sw-names
+b  dir2  fruits  hd-games    prog.c
+c  f1.c  games   java        sw-fruits
+
+
+6)
+talentum@talentum-virtual-machine:~/labs$ mkdir temp
+
+7)
+talentum@talentum-virtual-machine:~/labs$ cd ..
+talentum@talentum-virtual-machine:~$ pwd
+/home/talentum
+
+8)
+talentum@talentum-virtual-machine:~/labs/temp$ ls -l
+total 0
+-rw-rw-r-- 1 talentum talentum 0 Apr  9 10:26 f1.c
+-rw-rw-r-- 1 talentum talentum 0 Apr  9 10:26 f2.c
+-rw-rw-r-- 1 talentum talentum 0 Apr  9 10:26 f3.c
+-rw-rw-r-- 1 talentum talentum 0 Apr  9 10:26 first.java
+-rw-rw-r-- 1 talentum talentum 0 Apr  9 10:26 second.java
+
+9)
+
+10) 
+
+11) 
+talentum@talentum-virtual-machine:~/labs$ touch new/ashish.py
+
+
+12) 
+talentum@talentum-virtual-machine:~/labs$ cd new
+talentum@talentum-virtual-machine:~/labs/new$ ls 
+ashish.py
+
+13) 
+talentum@talentum-virtual-machine:~/labs$ rm -r newtalentum@talentum-virtual-machine:~/labs$ ls
+3  die   f2.c    hd-fruits   linus      sw-fruits1
+a  dir1  f3.c    hd-fruits1  linux      sw-names
+b  dir2  fruits  hd-games    prog.c     temp
+c  f1.c  games   java        sw-fruits
+talentum@talentum-virtual-machine:~/labs$ 
+
+14) 
+talentum@talentum-virtual-machine:~/labs/dir1$ ln name hdname
+talentum@talentum-virtual-machine:~/labs/dir1$ ls -l
+total 12
+-rwxr-xr-- 3 talentum talentum 55 Apr  9 09:43 hd-games
+-rw-rw-r-- 2 talentum talentum 22 Apr  9 10:49 hdname
+-rw-rw-r-- 2 talentum talentum 22 Apr  9 10:49 name
+lrwxrwxrwx 1 talentum talentum  5 Apr  9 09:37 sw-games2 -> games
+talentum@talentum-virtual-machine:~/labs/dir1$ 
+
+15) 
+talentum@talentum-virtual-machine:~/labs/dir1$ ln -s name swname
+talentum@talentum-virtual-machine:~/labs/dir1$ ls -l
+total 12
+-rwxr-xr-- 3 talentum talentum 55 Apr  9 09:43 hd-games
+-rw-rw-r-- 2 talentum talentum 22 Apr  9 10:49 hdname
+-rw-rw-r-- 2 talentum talentum 22 Apr  9 10:49 name
+lrwxrwxrwx 1 talentum talentum  5 Apr  9 09:37 sw-games2 -> games
+lrwxrwxrwx 1 talentum talentum  4 Apr  9 10:50 swname -> name
+
+16) 
+talentum@talentum-virtual-machine:~/labs$ cd c
+talentum@talentum-virtual-machine:~/labs/c$ touch hello1 hello2 hellofile
+talentum@talentum-virtual-machine:~/labs/c$ cd ..
+talentum@talentum-virtual-machine:~/labs$ mkdir hellodir
+talentum@talentum-virtual-machine:~/labs$ mkdir dirtalentum@talentum-virtual-machine:~/labs$ cd dir
+talentum@talentum-virtual-machine:~/labs/dir$ touch hellodir
+
+17) 
+talentum@talentum-virtual-machine:~/labs/c$ find . -type f -name "hello*"
+./hello1
+./hello2
+./hellofile
+talentum@talentum-virtual-machine:~/labs/c$ 
+
+18) talentum@talentum-virtual-machine:~/labs/c$ find . -type f -name "hello*" | wc -l
+3
+
+19)
+talentum@talentum-virtual-machine:~/labs/c/copyfile$ find . -type f -empty
+./a
+./b
+./c
+
+20) 
+talentum@talentum-virtual-machine:~/labs/c$ find . -type f -name "*.c" | wc -l
+3
+
+21) 
+talentum@talentum-virtual-machine:~/labs/c$ find . -type d -name "*" | wc -l
+2
+
+22) 
+talentum@talentum-virtual-machine:~/labs$ sort student
+1 babita 90
+2 edwina 74
+3 chandan 89
+4 daya 69 
+5 amit 59
+
+23) 
+talentum@talentum-virtual-machine:~/labs$ cat>countries
+india
+pakistan
+nepal
+brazil
+america
+canada
+japan
+france
+mescico
+china 
+shrilanka
+bhutan
+talentum@talentum-virtual-machine:~/labs$ cat countries
+india
+pakistan
+nepal
+brazil
+america
+canada
+japan
+france
+mescico
+china
+shrilanka
+bhutan
+talentum@talentum-virtual-machine:~/labs$ head countries
+india
+pakistan
+nepal
+brazil
+america
+canada
+japan
+france
+mescico
+china
+talentum@talentum-virtual-machine:~/labs$ tail countries
+nepal
+brazil
+america
+canada
+japan
+france
+mescico
+china
+shrilanka
+bhutan
+
+talentum@talentum-virtual-machine:~/labs$ head -n 7 countries | tail -n 2 
+canada
+japan
+
+24)
+talentum@talentum-virtual-machine:~/labs$ cat>data
+1231 Amitabh 1000000
+261 Priyanka 289050
+1653 ShahRukh 62645
+3823 Hritik 745218
+5183 Dipika 56123
+
+25) 
+
+talentum@talentum-virtual-machine:~/labs$ touch file100
+talentum@talentum-virtual-machine:~/labs$ chmod u+rwx,g+rw,o+r file100
+talentum@talentum-virtual-machine:~/labs$ chmod u+rw,g+r file100
+talentum@talentum-virtual-machine:~/labs$ chmod a+rwx file100
+talentum@talentum-virtual-machine:~/labs$ chmod u+rwx,g+r,o+r file100
+talentum@talentum-virtual-machine:~/labs$ chmod u+rw,g+rw,o+r file100
+talentum@talentum-virtual-machine:~/labs$ 
+
+26) 
+talentum@talentum-virtual-machine:~/labs/office_data/sales/product$ cp p1 ../../tech/development/.
+talentum@talentum-virtual-machine:~/labs/office_data$ ls -l
+total 12
+drwxrwxr-x 2 talentum talentum 4096 Apr  9 12:52 mkt
+drwxrwxr-x 3 talentum talentum 4096 Apr  9 12:51 sales
+drwxrwxr-x 4 talentum talentum 4096 Apr  9 12:53 tech
+talentum@talentum-virtual-machine:~/labs/office_data/tech/development$ cp ../../mkt/m3 ../../sales/product/.
+
